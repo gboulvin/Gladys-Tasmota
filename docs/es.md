@@ -16,7 +16,8 @@ y sensores. Sin nube.
 - **Medición de energía**: potencia, potencias aparente y reactiva, tensión, corriente, energía
   de hoy, de ayer y total (el total es un índice acumulado, utilizable por el seguimiento de
   energía de Gladys), medidores multicanal incluidos.
-- **Sensores**: temperatura, humedad, presión, iluminancia, CO2, COV, PM2.5 / PM10, distancia,
+- **Sensores**: temperatura, humedad, punto de rocío (un sensor genérico en °C / °F: Gladys no
+  tiene un tipo punto de rocío, y no debe contar como la temperatura de la habitación), presión, iluminancia, CO2, COV, PM2.5 / PM10, distancia,
   índice UV, humedad del suelo, entradas analógicas, contadores de impulsos, entradas de
   interruptor, temperatura del chip, señal Wi-Fi y tiempo activo.
 - **Disparadores de escena**: botón pulsado (simple, doble, triple… mantenido), entrada de

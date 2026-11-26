@@ -364,6 +364,14 @@ function measurementSpec(sensor, field, value, ctx) {
         min: -55,
         max: 150,
       });
+    case 'DewPoint':
+      // Gladys has no dew point category: a generic sensor in °C / °F, never
+      // a temperature-sensor, which would count in the temperature of the room
+      return feature(label('Dew point'), C.UNKNOWN, T.UNKNOWN.UNKNOWN, {
+        unit: ctx.tempUnit === 'F' ? U.FAHRENHEIT : U.CELSIUS,
+        min: -55,
+        max: 150,
+      });
     case 'Humidity':
       return feature(label('Humidity'), C.HUMIDITY_SENSOR, T.SENSOR.DECIMAL, { unit: U.PERCENT });
     case 'Pressure':

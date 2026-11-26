@@ -10,6 +10,13 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+### Added
+
+- Dew point of the climate sensors (AM2301, BME280, SHT3X…), as a generic
+  sensor in °C or °F: Gladys has no dew point type, and publishing it as a
+  temperature would count it in the temperature of the room. Click Update in
+  the Discovery tab to add it to an existing device.
+
 ### Fixed
 
 - An RFID reader's "Last badge" feature can be added: Gladys refused the

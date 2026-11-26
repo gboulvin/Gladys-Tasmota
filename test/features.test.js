@@ -36,7 +36,12 @@ test('a plug exposes its relay as a switch, with energy and climate sensors', ()
   assert.equal(readings['am2301-temperature'].value, 21.5);
   assert.equal(readings['am2301-temperature'].spec.unit, 'celsius');
   assert.equal(readings['am2301-humidity'].spec.category, C.HUMIDITY_SENSOR);
-  assert.equal(readings['am2301-dewpoint'], undefined, 'the dew point is not a room temperature');
+  // the dew point is a generic sensor, never a room temperature
+  assert.equal(readings['am2301-dewpoint'].value, 9.1);
+  assert.equal(readings['am2301-dewpoint'].spec.name, 'Dew point (AM2301)');
+  assert.equal(readings['am2301-dewpoint'].spec.category, C.UNKNOWN);
+  assert.equal(readings['am2301-dewpoint'].spec.type, T.UNKNOWN.UNKNOWN);
+  assert.equal(readings['am2301-dewpoint'].spec.unit, 'celsius');
   assert.equal(readings.rssi.value, 80);
   assert.equal(readings.uptime.value, 3600);
 });
@@ -100,7 +105,7 @@ test('multi-channel energy meters get one feature per channel', () => {
 test('environment sensors map to their Gladys categories', () => {
   const readings = byKey(
     extractReadings('sensors', {
-      BME280: { Temperature: 70.1, Humidity: 40, Pressure: 1013.2 },
+      BME280: { Temperature: 70.1, Humidity: 40, DewPoint: 44.2, Pressure: 1013.2 },
       BH1750: { Illuminance: 320 },
       SCD30: { CarbonDioxide: 650 },
       SDS0X1: { 'PM2.5': 12, PM10: 20 },
@@ -113,6 +118,7 @@ test('environment sensors map to their Gladys categories', () => {
     }),
   );
   assert.equal(readings['bme280-temperature'].spec.unit, 'fahrenheit');
+  assert.equal(readings['bme280-dewpoint'].spec.unit, 'fahrenheit');
   assert.equal(readings['bme280-pressure'].spec.unit, 'hPa');
   assert.equal(readings['bh1750-illuminance'].spec.category, C.LIGHT_SENSOR);
   assert.equal(readings['scd30-carbondioxide'].spec.category, C.CO2_SENSOR);

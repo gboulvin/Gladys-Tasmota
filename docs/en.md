@@ -14,7 +14,8 @@ relays, bulbs and LED strips, dimmers, shutters, fans, energy meters and sensors
 - **Energy metering**: power, apparent and reactive power, voltage, current, energy today,
   yesterday and total (the total is a cumulative index, usable by the Gladys energy monitoring),
   multi-channel meters included.
-- **Sensors**: temperature, humidity, pressure, illuminance, CO2, VOC, PM2.5 / PM10, distance,
+- **Sensors**: temperature, humidity, dew point (a generic sensor in °C / °F: Gladys has no dew
+  point type, and it must not count as the temperature of the room), pressure, illuminance, CO2, VOC, PM2.5 / PM10, distance,
   UV index, soil moisture, analog inputs, pulse counters, switch inputs, chip temperature, Wi-Fi
   signal and uptime.
 - **Scene triggers**: button pressed (single, double, triple… hold), switch input changed,

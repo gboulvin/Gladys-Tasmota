@@ -16,7 +16,8 @@ Sensoren. Keine Cloud.
 - **Energiemessung**: Leistung, Schein- und Blindleistung, Spannung, Strom, Energie heute,
   gestern und gesamt (der Gesamtwert ist ein kumulierter Zählerstand, nutzbar für die
   Energieüberwachung von Gladys), Mehrkanalzähler inklusive.
-- **Sensoren**: Temperatur, Luftfeuchtigkeit, Luftdruck, Helligkeit, CO2, VOC, PM2.5 / PM10,
+- **Sensoren**: Temperatur, Luftfeuchtigkeit, Taupunkt (ein generischer Sensor in °C / °F: Gladys
+  kennt keinen Taupunkt-Typ, und er darf nicht als Raumtemperatur zählen), Luftdruck, Helligkeit, CO2, VOC, PM2.5 / PM10,
   Entfernung, UV-Index, Bodenfeuchte, Analogeingänge, Impulszähler, Schaltereingänge,
   Chiptemperatur, WLAN-Signal und Laufzeit.
 - **Szenen-Auslöser**: Taste gedrückt (einfach, doppelt, dreifach… halten), Schaltereingang

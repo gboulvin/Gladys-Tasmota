@@ -16,7 +16,8 @@ capteurs. Aucun cloud.
 - **Mesure d'énergie** : puissance, puissances apparente et réactive, tension, courant, énergie
   du jour, de la veille et totale (le total est un index cumulé, exploitable par le suivi
   d'énergie de Gladys), compteurs multi-canaux compris.
-- **Capteurs** : température, humidité, pression, luminosité, CO2, COV, PM2.5 / PM10, distance,
+- **Capteurs** : température, humidité, point de rosée (un capteur générique en °C / °F : Gladys
+  n'a pas de type point de rosée, et il ne doit pas compter comme la température de la pièce), pression, luminosité, CO2, COV, PM2.5 / PM10, distance,
   indice UV, humidité du sol, entrées analogiques, compteurs d'impulsions, entrées interrupteur,
   température de la puce, signal Wi-Fi et durée de fonctionnement.
 - **Déclencheurs de scène** : bouton appuyé (simple, double, triple… appui long), entrée
