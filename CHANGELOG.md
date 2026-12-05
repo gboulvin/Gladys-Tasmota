@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [1.3.0] - 2026-12-05
+
 ### Added
 
 - Dew point of the climate sensors (AM2301, BME280, SHT3X…), as a generic
@@ -116,7 +118,8 @@ the notes of the version's GitHub Release.
 - `SECURITY.md`, `CLAUDE.md`, CI on Node 22 and 24, multi-arch Docker image
   (amd64, arm64), Release workflow and GitHub Releases.
 
-[Unreleased]: https://github.com/gboulvin/Gladys-Tasmota/compare/v1.2.0...HEAD
+[Unreleased]: https://github.com/gboulvin/Gladys-Tasmota/compare/v1.3.0...HEAD
+[1.3.0]: https://github.com/gboulvin/Gladys-Tasmota/compare/v1.2.0...v1.3.0
 [1.2.0]: https://github.com/gboulvin/Gladys-Tasmota/compare/v1.1.0...v1.2.0
 [1.1.0]: https://github.com/gboulvin/Gladys-Tasmota/compare/v1.0.3...v1.1.0
 [1.0.3]: https://github.com/gboulvin/Gladys-Tasmota/compare/v1.0.2...v1.0.3
